@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-33 -33 685 793" role="img" aria-label="ScoreSieve"><title>ScoreSieve</title><g transform="translate(-345 -152)">
+<defs><clipPath id="lens"><path d="M790 561 C790 540 723 508 650 508 C530 508 420 585 420 675 C420 757 495 818 590 818 C691 818 790 752 790 666 Z"/></clipPath><clipPath id="outline"><path d="M780 495 V152 L955 242 Q964 247 964 257 V355 Q964 369 951 364 L820 301 V666 C820 767 723 846 590 846 C480 846 394 773 394 675 C394 569 514 468 652 468 Q722 468 780 495 Z"/></clipPath></defs>
+<path fill="#EDF3F8" fill-rule="evenodd" d="M780 495 V152 L955 242 Q964 247 964 257 V355 Q964 369 951 364 L820 301 V666 C820 767 723 846 590 846 C480 846 394 773 394 675 C394 569 514 468 652 468 Q722 468 780 495 Z M790 561 C790 540 723 508 650 508 C530 508 420 585 420 675 C420 757 495 818 590 818 C691 818 790 752 790 666 Z"/>
+<g clip-path="url(#lens)" fill="none" stroke="#EDF3F8" stroke-width="7"><path d="M405 587 H652"/><path d="M405 636 H652"/><path d="M405 685 H652"/><path d="M405 733 H652"/><path d="M405 781 H652"/></g>
+<ellipse cx="548" cy="704" rx="39" ry="26" transform="rotate(-24 548 704)" fill="#EDF3F8"/><path d="M582 695 V587" stroke="#EDF3F8" stroke-width="8"/>
+<g fill="#95C6E7"><rect x="673" y="559" width="49" height="45"/><rect x="673" y="622" width="49" height="45"/><rect x="673" y="686" width="49" height="45"/></g>
+<g fill="#6FBBEE"><rect x="730" y="559" width="49" height="45"/><rect x="730" y="622" width="49" height="45"/><rect x="730" y="686" width="49" height="45"/></g>
+<rect x="643" y="468" width="18" height="379" fill="#8ACBF1" clip-path="url(#outline)"/>
+<g fill="none" stroke="#6FBBEE" stroke-width="25" stroke-linejoin="round"><path d="M358 515 V449 Q358 415 392 415 H482 M842 415 H884 Q918 415 918 449 V515 M358 766 V831 Q358 866 392 866 H460 M790 866 H855 Q889 866 889 831 V766"/></g>
+</g></svg>
