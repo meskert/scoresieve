@@ -4,7 +4,7 @@
 **Requirements baseline:** [`docs/knowledge/OMR_Feasibility_and_Technical_Specification_Go_v0.2.md`](../knowledge/OMR_Feasibility_and_Technical_Specification_Go_v0.2.md), Revision 0.2 of 2026-11-28. Its handoff section names it the initial requirements baseline.
 **Mode:** One system in one repository. No service registry exists, so this design uses single-system mode. There are no `contracts/` files.
 
-This document designs the deterministic V1 engine only. It writes no code. It does not settle the questions the specification defers to research; those are listed in [Gaps and open decisions](#gaps-and-open-decisions).
+This document designs the deterministic engine, an intermediate milestone for the [V1 app](requirements.md). The build order and diagram cover the engine only. [ADR 0001](../adr/0001-single-local-process.md) proposes a host-only browser UI that calls the same engine in-process. The app's HTTP listener is outside the engine boundary. See [Gaps and open decisions](#gaps-and-open-decisions) for research that remains open.
 
 ## Goal and quality attributes
 
@@ -24,7 +24,7 @@ The numeric targets are proposed acceptance criteria. They are not measured resu
 
 ## Container and component design
 
-One container. It is a single local process: the `omr` binary, which is also a Go library. There is no network listener, no database, no daemon and no external recognition service [K:…#o2, #o4].
+The engine is a Go library with a standalone CLI, `omr`. It needs no network listener, database, daemon, or external recognition service [K:…#o2, #o4]. The V1 app embeds the same library.
 
 | Container | Kind | Public interface | Version discipline | Consumers |
 | --- | --- | --- | --- | --- |
@@ -122,6 +122,19 @@ Contracts first is not an option here: the system has no inter-service contract.
 8. **Plan 7 — harness.** Corpus and ground truth, the matching algorithm and metrics, reproducibility hashes, benchmarks and fuzz targets [K:…#o14, #o15].
 
 Each step after Plan 0 is one `plan-change`. Later gates, the optional extension profile and model assistance stay outside this design [K:…#o16].
+
+## Steps
+
+| id | step | check |
+| --- | --- | --- |
+| 1 | Record the V1 scope and requirements APP-01 to APP-04 | `grep -q APP-04 docs/architecture/requirements.md` |
+| 2 | Revise ADR 0001 to an engine-first order with a host-only browser UI for the app | `grep -q "host-only browser UI" docs/adr/0001-single-local-process.md` |
+| 3 | State the engine boundary and keep the V1 app outside it | `metod validate --plan docs/architecture/system.md` |
+| 4 | Keep the approved baseline in the branch so citations resolve | `test -f docs/knowledge/OMR_Feasibility_and_Technical_Specification_Go_v0.2.md` |
+| 5 | Check every cited path and section heading resolves | `metod validate --docs` |
+| 6 | Gate, the plan slices cleanly and every check is one command | `metod validate --plan docs/architecture/system.md` |
+
+This table slices the design work that this branch delivers. It does not slice the engine build order above, which starts after this merge. Each later plan writes its own `## Steps` table and its own check commands at gates G0 to G3. Rows 1 to 3 are one slice and rows 4 to 6 are the next. A row that cannot pass the gate alone takes a partial check, so rows 1, 2, 4 and 5 are not checkpoints.
 
 ## Gaps and open decisions
 
