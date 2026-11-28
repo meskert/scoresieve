@@ -1,0 +1,41 @@
+{
+  "brand": {
+    "ink": "#2B2F33",
+    "blue": "#246FAA",
+    "data-blue": "#95C6E7",
+    "scan-blue": "#8ACBF1",
+    "paper": "#F2F2F2"
+  },
+  "light": {
+    "background": "#F2F2F2",
+    "surface": "#FFFFFF",
+    "text": "#2B2F33",
+    "text-muted": "#53616D",
+    "primary": "#246FAA",
+    "on-primary": "#FFFFFF",
+    "primary-hover": "#1D5988",
+    "border": "#C5CFD7",
+    "focus": "#246FAA",
+    "scan": "#8ACBF1",
+    "data": "#95C6E7",
+    "success": "#216E4E",
+    "warning": "#9A5800",
+    "error": "#B42332"
+  },
+  "dark": {
+    "background": "#1A1F25",
+    "surface": "#242B33",
+    "text": "#EDF3F8",
+    "text-muted": "#A9B8C6",
+    "primary": "#6FBBEE",
+    "on-primary": "#17222B",
+    "primary-hover": "#95C6E7",
+    "border": "#465563",
+    "focus": "#8ACBF1",
+    "scan": "#8ACBF1",
+    "data": "#95C6E7",
+    "success": "#70D4A3",
+    "warning": "#F2BD69",
+    "error": "#FF9AA5"
+  }
+}

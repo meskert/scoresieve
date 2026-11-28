@@ -1,0 +1,39 @@
+/* ScoreSieve design tokens */
+:root {
+  --ss-brand-ink: #2B2F33;
+  --ss-brand-blue: #246FAA;
+  --ss-brand-data-blue: #95C6E7;
+  --ss-brand-scan-blue: #8ACBF1;
+  --ss-brand-paper: #F2F2F2;
+  --ss-background: #F2F2F2;
+  --ss-surface: #FFFFFF;
+  --ss-text: #2B2F33;
+  --ss-text-muted: #53616D;
+  --ss-primary: #246FAA;
+  --ss-on-primary: #FFFFFF;
+  --ss-primary-hover: #1D5988;
+  --ss-border: #C5CFD7;
+  --ss-focus: #246FAA;
+  --ss-scan: #8ACBF1;
+  --ss-data: #95C6E7;
+  --ss-success: #216E4E;
+  --ss-warning: #9A5800;
+  --ss-error: #B42332;
+}
+
+[data-theme="dark"] {
+  --ss-background: #1A1F25;
+  --ss-surface: #242B33;
+  --ss-text: #EDF3F8;
+  --ss-text-muted: #A9B8C6;
+  --ss-primary: #6FBBEE;
+  --ss-on-primary: #17222B;
+  --ss-primary-hover: #95C6E7;
+  --ss-border: #465563;
+  --ss-focus: #8ACBF1;
+  --ss-scan: #8ACBF1;
+  --ss-data: #95C6E7;
+  --ss-success: #70D4A3;
+  --ss-warning: #F2BD69;
+  --ss-error: #FF9AA5;
+}
