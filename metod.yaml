@@ -1,0 +1,21 @@
+# metod.yaml: what metod installs in this folder. Written by `metod init`.
+source: 0.8.0
+mode: release
+packs:
+    - architecture
+    - core
+    - devops
+    - software
+targets:
+    - claude
+    - pi
+knowledge:
+    provider: korteks
+    approved_dirs:
+        - knowledge/
+        - docs/knowledge/
+        - docs/adr/
+        - docs/architecture/
+launch:
+    implementer:
+        mode: subagent
